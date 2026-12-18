@@ -68,12 +68,14 @@ main { padding-top: 86px; }
 .cmd-t    { grid-area: 7 / 3 / 9 / 5; }
 .chart-t  { grid-area: 9 / 3 / 11 / 4; }
 .keys-t   { grid-area: 9 / 4 / 11 / 5; }
-.ntu-f    { grid-area: 13 / 1 / 14 / 5; }
+.nf-ntu   { grid-area: 13 / 1 / 14 / 5; }
+.nf-smu   { grid-area: 14 / 1 / 15 / 5; }
+.nf-mu    { grid-area: 15 / 1 / 16 / 5; }
 .edu-t    { grid-area: 11 / 1 / 13 / 3; }
 .mentor-t { grid-area: 11 / 3 / 13 / 4; }
 .folio    { grid-area: 11 / 4 / 13 / 5; }
-.tools-t  { grid-area: 14 / 1 / 16 / 3; }
-.contact  { grid-area: 14 / 3 / 16 / 5; }
+.tools-t  { grid-area: 16 / 1 / 18 / 3; }
+.contact  { grid-area: 16 / 3 / 18 / 5; }
 
 /* Round arrow button, bottom-left of tiles that open something */
 .go { display: block; }
@@ -526,3 +528,17 @@ dialog[open] { animation: pop 0.22s ease; }
 
 .tab img.sm { height: 15px; }
 .tab img.sm { margin: 2.5px 0; }
+
+/* More alumni features + dark-mode metrics */
+.nf-smu .nf-btn { background: #2b2f6e; border-color: #2b2f6e; }
+.nf-smu .nf-btn:hover { background: transparent; color: #2b2f6e; }
+.nf-mu .nf-btn { background: #00747a; border-color: #00747a; }
+.nf-mu .nf-btn:hover { background: transparent; color: #00747a; }
+:root[data-theme="dark"] .p-row b, :root[data-theme="dark"] .phone.tilt .p-stat b { color: #fff; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .p-row b, :root:not([data-theme="light"]) .phone.tilt .p-stat b { color: #fff; }
+}
+:root[data-theme="dark"] .phone.chart .ch-n { color: #fff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .phone.chart .ch-n { color: #fff; } }
+:root[data-theme="dark"] .phone.tilt .avatar { color: #fff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .phone.tilt .avatar { color: #fff; } }
