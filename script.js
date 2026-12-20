@@ -2,8 +2,7 @@ const root = document.documentElement;
 
 // Theme toggle: follows the system until the visitor chooses.
 const themeBtn = document.getElementById("themeBtn");
-const isDark = () => (root.getAttribute("data-theme") ||
-  (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) === "dark";
+const isDark = () => (root.getAttribute("data-theme") || "light") === "dark";
 function syncTheme() {
   themeBtn.setAttribute("aria-pressed", String(isDark()));
   themeBtn.setAttribute("aria-label", isDark() ? "Switch to light mode" : "Switch to dark mode");
