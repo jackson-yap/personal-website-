@@ -542,3 +542,6 @@ dialog[open] { animation: pop 0.22s ease; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .phone.chart .ch-n { color: #fff; } }
 :root[data-theme="dark"] .phone.tilt .avatar { color: #fff; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .phone.tilt .avatar { color: #fff; } }
+
+/* Education logos: reserve space before images load */
+.chips img { height: auto; }
